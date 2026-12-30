@@ -1,0 +1,24 @@
+{
+ "linhas_diarias": 7869549,
+ "semanas": 1103170,
+ "series": 22939,
+ "produtos": 576,
+ "lojas": 1057,
+ "cidades": 18,
+ "semanas_calendario": 110,
+ "semanas_promocao": 391368,
+ "semanas_limpas": 666503,
+ "promocoes": 87653,
+ "promocoes_ate_12": 82244,
+ "duracao_mediana": 2.0,
+ "desconto_medio": 0.1452572005599645,
+ "eua": {
+  "transacoes": 1415551,
+  "produtos": 1282,
+  "semanas": 52,
+  "promocoes": 6162,
+  "promocoes_ate_12": 5534,
+  "venda_media_semana": 11.658646345853834,
+  "categorias": 133
+ }
+}

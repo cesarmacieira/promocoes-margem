@@ -1,0 +1,10 @@
+-r requirements.txt
+torch==2.14.1
+onnx==1.24.0
+polars==1.39.3
+scipy==1.18.1
+pyreadr==0.5.9
+matplotlib==3.9.2
+python-docx==1.2.0
+pywin32==312; sys_platform == "win32"
+pytest==8.4.2
